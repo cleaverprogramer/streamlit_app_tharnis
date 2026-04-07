@@ -1,5 +1,5 @@
 streamlit
 pandas
-PYPDF2
+PyPDF2
 textblob
 plotly
